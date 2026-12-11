@@ -1,11 +1,11 @@
 {
- "started": "2026-12-10 23:27:10 UTC",
+ "started": "2026-12-11 15:41:55 UTC",
  "events": [
   "No Gemini key: add the repository secret GEMINI_API_KEY to translate automatically."
  ],
  "langs": {},
  "needs": "GEMINI_API_KEY",
- "finished": "2026-12-10 23:27:10 UTC",
+ "finished": "2026-12-11 15:41:55 UTC",
  "coverage": {
   "zh-CN": 11111,
   "fr": 11111,
