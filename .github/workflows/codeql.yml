@@ -33,6 +33,6 @@ jobs:
               - lang
               - i18n
               - '*.json'
-      - uses: github/codeql-action/analyze@ce5e7eeac396d720fe2d802714996c8ce561e311 # v3
+      - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v3
         with:
           category: "/language:${{ matrix.language }}"
