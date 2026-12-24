@@ -27,7 +27,7 @@ jobs:
           python-version: '3.12'
       - name: Fetch official rates
         run: |
-          pip install --quiet pypdf==5.9.0 || true
+          pip install --quiet pypdf==5.9.0
           python scripts/update_rates.py
       - name: Commit and publish
         run: |
