@@ -11,7 +11,7 @@
 //   change are turned into tags on the first read. The old seed file is gone; a password that was in it must be changed.
 // • Signed family changes from developer mode (fcs1) are checked here with the developer's public key, as the old bot did.
 // No IP address is stored: the limit lives only in memory, keyed by a one-way fingerprint.
-import LEG_INBOX from './_legacy_inbox.json';
+const LEG_INBOX = null; // legacy seed removed from the repository (13.94 security hardening)
 
 const APP = 'calc', TOPIC = 'fc-in-318ca4899cb6f959f4e4de51';
 const PUB = {kty: 'RSA', e: 'AQAB', n: 'wxtR5meXd5lblZDdURSscmj48iXULVTtEJtrqAj6Lsm6GnSd18JVzEuhQfgRZJZ-3BXPJNaUWFEwRh2YAYsNpeceOWkrKeq3R4vigswqUDVSphAe-v_UUQoCpRXT3vypPYbBps_6ndsVcn96UjdW1Azz12ZrIn0JJprYVhZEh7UDpVoXM0WUHOxItdNHWfeOJ_D9dZXrYPlup9GANJsPMygFPbIv2bdIwHjoPxhir3ZmmGilH5yqTvOJw1Rc504ofLc9JY3oM1cR0pedexJbU8vZwrU2i5atTNvFRNvlh31HH7HrR5FZ1NZxHnRlyMit-lqGIlxA2THDeLLkqr_INQ'};
